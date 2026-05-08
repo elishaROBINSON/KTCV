@@ -1,0 +1,312 @@
+name,search_term,downloads_monthly,dependents,search_score,version,created,modified,age_days,versions_count,maintainers_count,dependencies_count,peer_dependencies_count,optional_dependencies_count,total_dependencies_count,unpacked_size,readme_chars,license,description
+serialize-javascript,javascript,212557893,2316,312.3016,7.0.5,2014-09-16,2026-03-25,4251,30,3,0,0,0,0,19174,6534,BSD-3-Clause,Serialize JavaScript to a superset of JSON that includes regular expressions and functions.
+javascript-obfuscator,javascript,4146966,549,310.12726,5.4.2,2016-05-09,2026-04-24,3650,261,1,23,0,0,23,11508000,65536,BSD-2-Clause,JavaScript obfuscator
+@lezer/javascript,javascript,15130611,52,305.8114,1.5.4,2021-08-11,2025-09-18,1730,41,1,3,0,0,3,326227,466,MIT,lezer-based JavaScript grammar
+@codemirror/lang-javascript,javascript,15206439,881,262.9352,6.2.5,2020-12-29,2026-04-13,1955,33,1,7,0,0,7,64094,8307,MIT,JavaScript language support for the CodeMirror code editor
+tree-sitter-javascript,javascript,1996194,399,257.25082,0.25.0,2014-08-24,2025-09-01,4274,70,14,2,1,0,3,6519921,1534,MIT,JavaScript grammar for tree-sitter
+@javascript-obfuscator/escodegen,javascript,4054698,22,256.1509,2.4.1,2020-11-04,2026-03-22,2010,9,1,4,0,1,5,105684,1554,BSD-2-Clause,`escodegen` fork for `javascript-obfuscator`
+sa-sdk-javascript,javascript,1465773,84,252.90378,1.27.11,2017-07-11,2025-09-09,3222,245,1,0,0,0,0,5913203,1717,Apache-2.0,official sensorsdata javascript sdk
+@babel/parser,javascript,677910616,5947,252.09044,7.29.3,2018-05-24,2026-04-30,2905,245,4,1,0,0,1,1997484,0,MIT,A JavaScript parser
+js-tokens,javascript,732536642,5814,249.60898,10.0.0,2014-03-08,2025-12-08,4442,25,1,0,0,0,0,15993,431,MIT,Tiny JavaScript tokenizer.
+@eslint/js,javascript,488484166,2890,243.5266,10.0.1,2023-01-31,2026-03-06,1192,87,2,0,1,0,1,15687,0,MIT,ESLint JavaScript language implementation
+minimatch,javascript,2447114723,11415,234.31285,10.2.5,2011-07-16,2026-03-30,5409,144,1,1,0,0,1,536120,19863,BlueOak-1.0.0,a glob matcher in javascript
+@types/serialize-javascript,javascript,718659,28,226.21004,5.0.4,2017-03-29,2025-08-03,3326,10,1,0,0,0,0,6567,15,MIT,TypeScript definitions for serialize-javascript
+ejs,javascript,131743649,15365,223.58688,5.0.2,2011-02-14,2026-04-11,5561,78,1,0,0,0,0,205176,13476,Apache-2.0,Embedded JavaScript templates
+three,javascript,36825242,5012,219.70695,0.184.0,2012-12-07,2026-04-16,4899,310,2,0,0,0,0,36963785,2969,MIT,JavaScript 3D library
+sprintf-js,javascript,377504071,3042,218.5568,1.1.3,2013-04-03,2024-10-22,4782,8,1,0,0,0,0,39879,6308,BSD-3-Clause,JavaScript sprintf implementation
+teleport-javascript,javascript,2920107,15,217.27875,1.0.0,2019-11-06,2025-12-03,2374,3,2,0,0,0,0,39378,1980,ISC,"A super light and fast JavaScript object (de)serialization that includes date, bigint, regex, etc."
+verror,javascript,98792651,1526,215.31554,1.10.1,2012-04-18,2025-11-26,5132,23,12,3,0,0,3,35650,21124,MIT,richer JavaScript errors
+@sinonjs/fake-timers,javascript,259050707,34,213.84203,15.4.0,2020-02-04,2026-05-05,2284,50,6,1,0,0,1,146811,24560,BSD-3-Clause,Fake JavaScript timers
+rxjs,javascript,362346871,43781,213.61333,7.8.2,2012-03-04,2025-02-22,5177,166,3,1,0,0,1,4497673,3834,Apache-2.0,Reactive Extensions for modern JavaScript
+diff,javascript,424122008,8960,212.46114,9.0.0,2011-03-29,2026-04-13,5518,56,2,0,0,0,0,615597,0,BSD-3-Clause,A JavaScript text diff implementation.
+@supabase/supabase-js,javascript,82213600,2568,211.93965,2.105.3,2020-01-17,2026-05-07,2302,704,15,5,0,0,5,483081,0,MIT,Isomorphic Javascript SDK for Supabase
+@imagekit/javascript,javascript,51448,5,210.053,5.3.0,2025-04-06,2026-04-06,396,12,1,0,0,0,0,155795,2970,MIT,ImageKit Javascript SDK
+eslint,javascript,547123381,24687,208.90387,10.3.0,2013-07-04,2026-05-01,4690,418,2,30,1,0,31,2906075,20864,MIT,An AST-based pattern checker for JavaScript.
+@jupyterlab/javascript-extension,javascript,121878,8,208.70871,4.5.7,2018-06-29,2026-04-29,2868,398,8,2,0,0,2,9648,396,BSD-3-Clause,JupyterLab - Javascript Renderer
+html2canvas,javascript,57396668,3463,208.51366,1.4.1,2015-01-19,2025-11-13,4126,42,1,2,0,0,2,3379055,3775,MIT,Screenshots with JavaScript
+@flatfile/javascript,javascript,84101,2,208.08742,1.5.7,2023-07-18,2026-04-23,1023,82,12,8,0,0,8,11393498,742,ISC,Flatfile embedded with vanilla javascript.
+globals,javascript,961928110,5158,207.7667,17.6.0,2012-11-03,2026-05-01,4933,136,4,0,0,0,0,245968,1621,MIT,Global identifiers from different JavaScript environments
+@azure/abort-controller,javascript,92095909,363,206.95705,2.1.2,2019-06-27,2026-03-19,2505,535,3,1,0,0,1,32965,0,MIT,Microsoft Azure SDK for JavaScript - Aborter
+@kameleoon/javascript-sdk,javascript,70644,3,206.41345,4.23.0,2022-10-28,2026-05-07,1287,98,3,1,0,0,1,2604787,4731,ISC,Kameleoon JavaScript SDK
+typescript,javascript,788629306,63903,204.93295,6.0.3,2012-10-01,2026-04-16,4966,3760,6,0,0,0,0,24346827,2842,Apache-2.0,TypeScript is a language for application scale JavaScript development
+lago-javascript-client,javascript,160330,0,204.93217,1.47.0,2023-01-13,2026-05-07,1210,64,1,0,0,0,0,1395255,3705,MIT,Lago JavaScript API Client
+@types/smartystreets-javascript-sdk,javascript,446235,1,203.81676,5.1.0,2020-09-14,2025-08-03,2061,16,1,1,0,0,1,74421,15,MIT,TypeScript definitions for smartystreets-javascript-sdk
+bare-stream,javascript,99943234,42,203.70868,2.13.1,2024-04-23,2026-04-28,744,36,1,2,3,0,5,51209,150,Apache-2.0,Streaming data for JavaScript
+uglify-js,javascript,173249335,4757,200.69351,3.19.3,2011-01-05,2025-11-26,5601,288,3,0,0,0,0,1304556,57514,BSD-2-Clause,"JavaScript parser, mangler/compressor and beautifier toolkit"
+bare-events,javascript,130390093,113,200.67828,2.8.2,2023-05-16,2026-03-31,1087,27,1,0,1,0,1,33867,280,Apache-2.0,Event emitters for JavaScript
+coffeescript,javascript,6643678,636,200.53758,2.7.0,2014-03-02,2023-01-08,4449,73,3,0,0,0,0,1890484,2774,MIT,Unfancy JavaScript
+pretty-format,javascript,767360957,1571,198.59944,30.4.0,2015-03-08,2026-05-07,4078,250,5,4,0,0,4,61054,0,MIT,Stringify any JavaScript value.
+@tootallnate/quickjs-emscripten,javascript,94896024,6,198.49948,0.23.0,2023-07-18,2023-07-18,1024,1,1,0,0,0,0,1732565,23407,MIT,"Javascript/Typescript bindings for QuickJS, a modern Javascript interpreter, compiled to WebAssembly."
+@azure/logger,javascript,53465082,273,197.4883,1.3.0,2019-10-22,2026-03-19,2388,459,3,2,0,0,2,40740,0,MIT,Microsoft Azure SDK for JavaScript - Logger
+ews-javascript-api,javascript,89069,16,196.47253,0.15.3,2015-06-21,2024-05-13,3972,63,1,7,0,0,7,5966924,15475,MIT,EWS Managed api in JavaScript
+jest-watcher,javascript,200626047,887,196.21404,30.4.0,2018-05-30,2026-05-07,2899,153,5,8,0,0,8,22842,0,MIT,Delightful JavaScript Testing.
+cloudevents,javascript,7301569,112,196.04495,10.0.0,2018-05-05,2025-06-10,2924,33,3,6,0,0,6,753499,12017,Apache-2.0,CloudEvents SDK for JavaScript
+mime-types,javascript,806518093,11741,195.73373,3.0.2,2014-05-02,2025-11-20,4388,58,5,1,0,0,1,22871,4472,MIT,The ultimate javascript content-type utility.
+@forgerock/javascript-sdk,javascript,65635,7,195.22112,4.9.1,2019-07-31,2026-05-06,2472,102,13,2,0,0,2,566343,6907,MIT,ForgeRock JavaScript SDK
+jest-cli,javascript,183172855,1475,195.19516,30.4.0,2014-03-25,2026-05-07,4426,414,5,10,1,0,11,35334,0,MIT,Delightful JavaScript Testing.
+jsprim,javascript,93962657,454,195.1519,2.0.2,2012-04-18,2025-11-26,5132,29,12,4,0,0,4,31357,10776,MIT,utilities for primitive JavaScript types
+@jest/core,javascript,179950789,45,194.6524,30.4.0,2019-03-05,2026-05-07,2620,167,5,27,1,0,28,145635,0,MIT,Delightful JavaScript Testing.
+date-fns,javascript,339540169,25721,194.6381,4.1.0,2014-10-06,2025-08-03,4231,204,1,0,0,0,0,22601076,1783,MIT,Modern JavaScript date utility library
+protobufjs,javascript,238326653,5492,194.51448,8.0.3,2013-03-01,2026-05-03,4815,192,3,2,0,0,2,3160178,0,BSD-3-Clause,Protocol Buffers for JavaScript (& TypeScript).
+@algolia/recommend,javascript,21722442,9,194.4757,5.52.1,2021-06-23,2026-05-05,1779,263,4,4,0,0,4,881466,3641,MIT,JavaScript client for recommend
+jquery,javascript,82934451,21977,194.37625,4.0.0,2011-03-19,2026-01-18,5528,64,5,0,0,0,0,2889460,6440,MIT,JavaScript library for DOM operations
+jest,javascript,185508850,13404,194.20074,30.4.0,2012-02-22,2026-05-07,5188,378,5,4,1,0,5,6698,0,MIT,Delightful JavaScript Testing.
+tmpl,javascript,165919449,983,194.14185,1.0.5,2011-08-08,2022-06-27,5386,5,1,0,0,0,0,2774,263,BSD-3-Clause,JavaScript micro templates.
+pacote,javascript,50298780,642,193.99103,21.5.0,2016-11-27,2026-04-22,3448,236,4,17,0,0,17,76680,12984,ISC,JavaScript package downloader
+@putout/processor-javascript,javascript,68513,1,193.8585,5.0.0,2020-11-02,2023-06-12,2012,7,1,0,1,0,1,3134,447,MIT,🐊Putout processor for javascript
+esbuild,javascript,872299512,7004,193.70753,0.28.0,2017-11-26,2026-04-02,3084,480,1,0,0,26,26,146927,175,MIT,An extremely fast JavaScript and CSS bundler and minifier.
+vite-plugin-javascript-obfuscator,javascript,144072,6,193.64934,3.1.0,2022-07-13,2023-11-07,1394,8,1,2,0,0,2,10567,2335,MIT,A Vite Plugin for javascript-obfuscator
+@hint/parser-javascript,javascript,107649,5,193.18774,3.1.25,2018-07-16,2024-08-29,2851,49,5,7,1,0,8,27079,1388,Apache-2.0,webhint parser needed to analyze JavaScript files
+motion,javascript,48603058,1416,193.18465,12.38.0,2013-12-26,2026-03-17,4514,432,2,2,3,0,5,615405,6545,MIT,An animation library for JavaScript and React.
+@atomicfi/transact-javascript,javascript,47147,1,193.17863,3.0.11,2021-11-23,2026-02-20,1626,24,4,0,0,0,0,19502,191,ISC,Atomic Transact Javascript SDK.
+recma-parse,javascript,15664293,2,192.7139,1.0.0,2024-10-18,2024-10-19,566,1,4,4,0,0,4,11887,6675,MIT,recma plugin to parse JavaScript
+recma-stringify,javascript,15662229,5,192.7123,1.0.0,2024-10-18,2024-10-19,566,1,4,4,0,0,4,12656,6771,MIT,recma plugin to serialize JavaScript
+@algolia/ingestion,javascript,18000256,2,192.21939,1.52.1,2022-12-15,2026-05-05,1239,196,103,4,0,0,4,2379279,3641,MIT,JavaScript client for ingestion
+@algolia/monitoring,javascript,17988868,2,192.07347,1.52.1,2023-07-25,2026-05-05,1017,151,103,4,0,0,4,474874,3657,MIT,JavaScript client for monitoring
+ast-types-flow,javascript,130721063,514,192.01877,0.0.8,2015-09-14,2023-04-15,3888,8,1,0,0,0,0,125975,2007,MIT,Flow types for the Javascript AST
+decimal.js,javascript,252390557,3811,191.31581,10.6.0,2014-04-02,2025-07-06,4418,53,1,0,0,0,0,284347,8574,MIT,An arbitrary-precision Decimal type for JavaScript.
+bare-path,javascript,95556738,125,191.2075,3.0.0,2023-05-16,2026-03-31,1087,11,1,1,0,0,1,35411,225,Apache-2.0,Path manipulation library for JavaScript
+@sentry/core,javascript,148343043,233,191.14972,10.52.0,2017-12-07,2026-05-07,3073,702,1,0,0,0,0,6892748,901,MIT,Base implementation for all Sentry JavaScript SDKs
+@algolia/abtesting,javascript,16441365,2,191.07434,1.18.1,2025-07-07,2026-05-05,304,35,103,4,0,0,4,531238,3648,MIT,JavaScript client for abtesting
+regexp-tree,javascript,45463522,77,190.22058,0.1.27,2017-03-19,2023-09-10,3336,114,1,0,0,0,0,313692,43766,MIT,Regular Expressions parser in JavaScript
+ext,javascript,48287068,147,190.10178,1.7.0,2015-01-01,2022-08-31,4144,15,1,1,0,0,1,23083,1386,ISC,JavaScript utilities with respect to emerging standard
+npm,javascript,57435673,6589,190.04108,11.14.0,2013-07-12,2026-05-06,4682,590,4,65,0,0,65,11572124,0,Artistic-2.0,a package manager for JavaScript
+jspdf,javascript,55758103,2300,189.81598,4.2.1,2015-05-19,2026-03-17,4006,34,1,3,0,4,7,30192058,12340,MIT,PDF Document creation from JavaScript
+jsep,javascript,40545545,265,189.50146,1.4.0,2013-12-07,2024-11-05,4534,33,3,0,0,0,0,392174,7763,MIT,a tiny JavaScript expression parser
+onnxruntime-common,javascript,11833120,42,189.39073,1.25.1,2021-05-01,2026-04-29,1832,125,4,0,0,0,0,561613,497,MIT,ONNXRuntime JavaScript API library
+@sentry/types,javascript,60037621,269,188.34721,10.52.0,2018-06-27,2026-05-07,2871,650,1,1,0,0,1,74948,904,MIT,Types for all Sentry JavaScript SDKs
+sass,javascript,113497287,11727,188.11932,1.99.0,2017-06-06,2026-04-02,3257,313,2,3,0,1,4,5932156,7403,MIT,A pure JavaScript implementation of Sass.
+workerd,javascript,49444166,26,187.71706,1.20260507.1,2022-09-15,2026-05-07,1330,411,1,0,0,5,5,4757851,235,Apache-2.0,"👷 workerd, Cloudflare's JavaScript/Wasm Runtime"
+@algolia/client-personalization,javascript,23261470,3,186.8388,5.52.1,2021-06-23,2026-05-05,1779,263,103,4,0,0,4,379331,3828,MIT,JavaScript client for client-personalization
+@algolia/client-search,javascript,25940704,84,186.75514,5.52.1,2019-11-28,2026-05-05,2352,304,4,4,0,0,4,3319637,3684,MIT,JavaScript client for client-search
+js2xmlparser,javascript,15236866,481,186.7162,5.0.0,2012-08-11,2023-04-25,5017,19,1,1,0,0,1,59926,4337,Apache-2.0,Parses JavaScript objects into XML
+zone.js,javascript,24833569,13233,186.70192,0.16.2,2014-03-31,2026-05-06,4420,128,2,0,0,0,0,1797068,10581,MIT,Zones for JavaScript
+jmespath,javascript,40635967,373,186.42856,0.16.0,2014-04-25,2022-06-19,4395,10,1,0,0,0,0,81076,2011,Apache-2.0,JMESPath implementation in javascript
+pptxgenjs,javascript,11615655,248,186.22044,4.0.1,2016-09-03,2025-06-26,3533,59,1,4,0,0,4,2605307,8732,MIT,Create JavaScript PowerPoint Presentations
+@sentry/utils,javascript,48669586,122,186.14406,8.55.2,2018-03-12,2026-04-28,2978,550,1,1,0,0,1,347192,1107,MIT,Utilities for all Sentry JavaScript SDKs
+standard,javascript,2092920,595,185.95068,17.1.2,2015-01-27,2024-09-13,4118,185,16,9,0,0,9,163715,36707,MIT,JavaScript Standard Style
+@algolia/client-analytics,javascript,24263836,6,185.87889,5.52.1,2019-11-28,2026-05-05,2352,303,4,4,0,0,4,1496363,3732,MIT,JavaScript client for client-analytics
+cropperjs,javascript,5959076,953,185.81818,2.1.1,2015-08-25,2026-04-06,3908,84,1,2,0,0,2,443874,821,MIT,JavaScript image cropper.
+launchdarkly-js-client-sdk,javascript,10282612,113,185.72102,3.9.1,2019-05-08,2026-04-06,2556,73,1,2,0,0,2,1051459,6781,Apache-2.0,LaunchDarkly SDK for JavaScript
+@google/generative-ai,javascript,11864323,1774,185.46432,0.24.1,2023-12-12,2025-04-30,877,40,3,0,0,0,0,419936,1866,Apache-2.0,Google AI JavaScript SDK
+@azure/storage-blob,javascript,25957309,942,185.0984,12.31.0,2018-09-10,2026-03-19,2796,581,6,14,0,0,14,15105876,0,MIT,Microsoft Azure Storage SDK for JavaScript - Blob
+mustache,javascript,55329812,5630,184.91699,4.2.0,2012-01-09,2024-10-22,5232,39,3,0,0,0,0,113734,16824,MIT,Logic-less {{mustache}} templates with JavaScript
+rehype-minify-javascript-url,javascript,87003,3,184.8901,5.0.1,2016-09-08,2024-09-27,3528,12,3,5,0,0,5,10367,5372,MIT,rehype plugin to minify JavaScript URLs
+@dagrejs/dagre,javascript,8762891,231,184.16896,3.0.0,2017-12-26,2026-03-22,3054,18,3,1,0,0,1,1186652,794,MIT,Graph layout for JavaScript
+framer-motion,javascript,164453100,7807,183.7495,12.38.0,2019-01-14,2026-04-28,2670,1381,69,3,3,0,6,4730874,6486,MIT,A simple and powerful JavaScript animation library
+utility,utility,1640305,281,1683.5039,2.5.0,2012-11-12,2025-01-14,4924,64,3,3,0,0,3,189277,10198,MIT,A collection of useful utilities.
+utility-types,utility,32833499,1106,402.428,3.11.0,2017-12-30,2024-01-18,3050,20,1,0,0,0,0,64326,27609,MIT,Utility Types Collection for TypeScript
+statuses,utility,601429741,1820,292.0296,2.0.2,2014-03-13,2025-06-06,4438,15,4,0,0,0,0,12505,3866,MIT,HTTP status utility
+unist-util-visit,utility,174753759,3732,280.10416,5.1.0,2015-08-01,2026-01-22,3932,24,2,3,0,0,3,33781,8582,MIT,unist utility to visit nodes
+mdast-util-from-markdown,utility,143586039,560,277.0393,2.0.3,2020-08-31,2026-02-21,2075,32,2,12,0,0,12,97286,14465,MIT,mdast utility to parse markdown
+micromark-util-symbol,utility,173274921,180,276.94934,2.0.1,2021-06-07,2024-11-12,1795,9,1,0,0,0,0,40530,4597,MIT,micromark utility with symbols
+@oozcitak/util,utility,36388282,41,276.68033,11.0.0,2019-11-07,2026-02-03,2373,36,1,0,0,0,0,49736,590,MIT,Utility functions
+@babel/helper-string-parser,utility,513628691,17,268.57208,7.27.1,2022-08-01,2026-04-29,1375,44,4,0,0,0,0,31816,0,MIT,A utility package to parse strings
+should-util,utility,17305550,5,266.53293,1.0.1,2016-08-08,2023-07-10,3559,2,1,0,0,0,0,4220,25,MIT,Utility functions
+@humanwhocodes/retry,utility,458904424,16,263.52252,0.4.3,2024-01-17,2025-05-07,841,15,1,0,0,0,0,65711,4267,Apache-2.0,A utility to retry failed async methods.
+ms,utility,1821883313,9768,262.85858,2.1.3,2011-12-21,2025-09-08,5251,32,6,0,0,0,0,6721,0,MIT,Tiny millisecond conversion utility
+hast-util-to-html,utility,47053195,364,261.52692,9.0.5,2016-06-18,2025-02-19,3610,31,2,11,0,0,11,71798,11794,MIT,hast utility to serialize to HTML
+hastscript,utility,82689610,309,261.46405,9.0.1,2016-02-24,2025-02-19,3725,22,2,5,0,0,5,49362,11499,MIT,hast utility to create trees
+micromark-util-sanitize-uri,utility,140134484,56,260.74545,2.0.1,2021-06-07,2024-11-12,1795,9,1,3,0,0,3,17917,6024,MIT,micromark utility to sanitize urls
+micromark-util-resolve-all,utility,131321839,45,260.6344,2.0.1,2021-06-07,2024-11-12,1795,8,1,1,0,0,1,10316,6205,MIT,micromark utility to resolve subtokens
+micromark-util-subtokenize,utility,130905981,23,259.8673,2.1.0,2021-06-07,2025-02-27,1795,14,1,4,0,0,4,51162,4616,MIT,micromark utility to tokenize subtokens
+mdast-util-to-markdown,utility,126816630,390,259.2356,2.1.2,2020-09-09,2024-11-04,2066,41,2,9,0,0,9,148937,21590,MIT,mdast utility to serialize markdown
+ts-toolbelt,utility,33430282,567,258.0559,9.6.0,2019-05-24,2023-12-04,2540,916,1,0,0,0,0,247882,24444,Apache-2.0,TypeScript's largest utility library
+@mui/types,utility,52798600,142,253.56027,9.0.0,2021-09-02,2026-04-07,1708,56,11,1,1,0,2,94802,41,MIT,Utility types for Material UI.
+micromark-util-character,utility,167317924,173,253.33704,2.1.1,2021-06-07,2024-11-12,1795,11,1,2,0,0,2,42421,11703,MIT,micromark utility to handle character codes
+@vue/devtools-kit,utility,22533533,25,251.2028,8.1.1,2023-12-29,2026-03-23,860,90,1,4,0,0,4,448066,49,MIT,> Utility kit for DevTools.
+micromark-util-decode-string,utility,126872770,24,249.494,2.0.1,2021-09-19,2024-11-12,1691,6,1,4,0,0,4,11088,4692,MIT,micromark utility to decode markdown strings
+mdast-util-to-hast,utility,130615156,312,249.27188,13.2.1,2016-06-18,2025-11-23,3610,60,2,9,0,0,9,132114,38246,MIT,mdast utility to transform to hast
+bytes,utility,403763870,2463,247.86082,3.1.2,2012-06-11,2023-07-12,5078,18,2,0,0,0,0,12270,4736,MIT,Utility to parse a string bytes to bytes and vice-versa
+hast-util-raw,utility,46992620,82,247.02924,9.1.0,2016-10-20,2024-11-14,3486,29,2,13,0,0,13,34875,8019,MIT,hast utility to reparse a tree
+unist-util-position,utility,123330328,152,246.0128,5.0.0,2016-06-13,2023-07-07,3615,13,2,1,0,0,1,12779,6544,MIT,unist utility to get the position of a node
+hast-util-from-parse5,utility,54856815,56,245.53119,8.0.3,2016-07-26,2025-02-19,3572,23,2,8,0,0,8,24588,8459,MIT,hast utility to transform from a `parse5` AST
+@webassemblyjs/helper-buffer,utility,163879884,4,244.973,1.14.1,2018-03-05,2024-11-06,2985,84,1,0,0,0,0,10781,28,MIT,Buffer manipulation utility
+debug,utility,2445565923,56618,244.8867,4.4.3,2011-11-29,2025-09-13,5273,77,2,1,0,0,1,42793,22109,MIT,Lightweight debugging utility for Node.js and the browser
+@protobufjs/codegen,utility,176355902,78,244.23033,2.0.5,2016-12-11,2026-04-27,3434,15,3,0,0,0,0,9749,1872,BSD-3-Clause,A minimalistic code generation utility.
+@emotion/memoize,utility,139602530,42,243.77037,0.9.0,2018-04-07,2024-07-19,2952,19,4,0,0,0,0,4009,28,MIT,emotion's memoize utility
+crelt,utility,53632121,54,243.65796,1.0.6,2020-03-12,2023-05-17,2247,7,1,0,0,0,0,5387,764,MIT,Tiny DOM-element-creation utility
+y-utility,utility,167487,5,243.62155,0.1.4,2022-03-20,2024-05-08,1508,5,1,1,1,0,2,1003166,3630,MIT,Utility features for Yjs
+classnames,utility,106937936,45182,243.60371,2.5.1,2014-11-05,2024-12-13,4201,30,2,0,0,0,0,23581,9068,MIT,A simple utility for conditionally joining classNames together
+@webassemblyjs/helper-numbers,utility,146889545,1,243.5015,1.14.1,2021-01-07,2024-11-06,1946,11,1,3,0,0,3,10464,28,MIT,Number parsing utility
+hast-util-sanitize,utility,19724771,109,242.817,5.0.2,2016-06-18,2024-10-25,3610,20,2,3,0,0,3,47656,11402,MIT,hast utility to sanitize nodes
+esutils,utility,510903943,2184,242.572,2.0.3,2013-11-25,2023-05-10,4546,13,2,0,0,0,0,50582,6828,BSD-2-Clause,utility box for ECMAScript language tools
+@wdio/utils,utility,14384020,31,242.42862,9.27.1,2019-02-20,2026-04-30,2633,343,3,14,0,0,14,128968,108,MIT,A WDIO helper utility to provide several utility functions used across the project.
+micromark-util-encode,utility,140072361,25,241.51572,2.0.1,2021-06-07,2024-11-12,1795,9,1,0,0,0,0,7971,4448,MIT,micromark utility to encode dangerous html characters
+micromark-util-decode-numeric-character-reference,utility,131132013,27,240.4053,2.0.2,2021-06-20,2024-11-12,1782,6,1,1,0,0,1,11414,5301,MIT,micromark utility to decode numeric character references
+@vitest/utils,utility,304691277,32,239.41916,4.1.5,2023-01-09,2026-05-05,1214,187,5,3,0,0,3,166878,0,MIT,Shared Vitest utility functions
+jsx-ast-utils,utility,176625049,1017,237.72066,3.3.5,2016-06-09,2023-07-29,3619,35,3,4,0,0,4,235572,9090,MIT,AST utility module for statically analyzing JSX
+@radix-ui/react-primitive,utility,490395185,284,237.16718,2.1.4,2021-01-22,2025-12-24,1931,222,4,1,4,0,5,22459,81,MIT,"This is an internal utility, not intended for public usage."
+cssnano-utils,utility,59150546,325,235.64752,6.0.0,2020-03-18,2026-05-06,2241,38,4,0,1,0,1,6736,705,MIT,Utility methods and plugin for cssnano projects
+oas-kit-common,utility,16700770,10,235.33316,1.0.8,2018-06-27,2022-05-12,2871,8,1,1,0,0,1,5205,55,BSD-3-Clause,Common utility functions for oas-kit
+min-dash,utility,1894052,424,234.90027,5.0.0,2017-10-20,2026-05-04,3121,32,11,0,0,0,0,75997,1051,MIT,Minimum utility toolbelt
+@apollo/utils.withrequired,utility,11001011,5,234.83192,3.0.0,2022-06-09,2026-01-22,1428,5,5,0,0,0,0,3594,579,MIT,TypeScript utility type WithRequired
+@radix-ui/react-context,utility,375316361,233,234.37717,1.1.3,2021-03-03,2025-12-24,1891,107,4,0,2,0,2,29789,79,MIT,"This is an internal utility, not intended for public usage."
+@azure/core-util,utility,55365789,159,233.78969,1.13.1,2021-05-07,2026-03-19,1826,452,3,3,0,0,3,164972,0,MIT,Core library for shared utility methods
+@istanbuljs/load-nyc-config,utility,173190393,46,233.0635,1.1.0,2019-10-06,2022-04-05,2405,5,5,5,0,0,5,10873,2182,ISC,Utility function to load nyc configuration
+micromark-util-combine-extensions,utility,130712065,62,232.57643,2.0.1,2021-06-07,2024-11-12,1795,8,1,2,0,0,2,12387,5630,MIT,micromark utility to combine syntax or html extensions
+mdast-util-phrasing,utility,116477393,68,232.56993,4.1.0,2017-12-03,2024-02-01,3077,9,2,2,0,0,2,10032,5291,MIT,mdast utility to check if a node is phrasing content
+micromark-util-types,utility,153478372,167,232.47992,2.0.2,2021-06-07,2025-02-27,1795,11,1,0,0,0,0,38950,3912,MIT,micromark utility with a couple of typescript types
+unist-util-is,utility,181257269,279,232.39975,6.0.1,2015-09-02,2025-10-16,3900,20,2,1,0,0,1,31489,8826,MIT,unist utility to check if a node passes a test
+process-warning,utility,135963604,125,232.1698,5.0.0,2021-12-28,2025-03-03,1591,11,10,0,0,0,0,24591,4333,MIT,A small utility for creating warnings and emitting them.
+react-merge-refs,utility,7592855,526,231.99715,3.0.2,2019-09-19,2025-05-08,2422,10,1,0,1,0,1,5991,1317,MIT,React utility to merge refs.
+@radix-ui/primitive,utility,272092206,143,231.65504,1.1.3,2021-03-03,2025-12-24,1891,73,4,0,0,0,0,15534,0,MIT,"This is an internal utility, not intended for public usage."
+esast-util-from-estree,utility,15711443,2,231.35016,2.0.0,2021-02-18,2023-07-31,1904,7,2,4,0,0,4,13418,5799,MIT,esast utility to transform from estree
+micromark-util-html-tag-name,utility,128624533,23,230.53969,2.0.1,2021-06-07,2024-11-12,1795,9,1,0,0,0,0,10426,5360,MIT,micromark utility with list of html tag names
+@radix-ui/react-dismissable-layer,utility,250867555,125,230.08748,1.1.11,2020-12-15,2025-12-24,1969,280,4,5,4,0,9,67278,0,MIT,"This is an internal utility, not intended for public usage."
+estree-util-visit,utility,26628373,47,229.95325,2.0.0,2021-02-18,2023-07-19,1904,5,2,2,0,0,2,22613,8925,MIT,esast (and estree) utility to visit nodes
+hast-util-to-parse5,utility,46955509,19,229.86172,8.0.1,2016-07-26,2025-12-04,3572,16,2,7,0,0,7,20064,6253,MIT,hast utility to transform to a `parse5` AST
+archiver-utils,utility,142340338,56,229.7482,5.0.2,2015-11-30,2024-03-10,3811,16,1,7,0,0,7,12552,282,MIT,utility functions for archiver
+@radix-ui/react-collection,utility,226150551,56,229.51042,1.1.8,2020-12-15,2025-12-24,1969,228,4,4,4,0,8,132343,0,MIT,"This is an internal utility, not intended for public usage."
+@jsonjoy.com/fs-node-utils,utility,22371039,13,229.49686,4.57.2,2026-01-19,2026-04-16,108,11,2,1,1,0,2,67659,102,Apache-2.0,Utility functions for Node.js fs module
+@radix-ui/react-presence,utility,250631555,79,229.40932,1.1.5,2020-12-15,2025-12-24,1969,170,4,2,4,0,6,38993,0,MIT,"This is an internal utility, not intended for public usage."
+mdast-util-to-string,utility,153608869,606,229.29851,4.0.0,2015-07-02,2023-07-07,3962,17,2,1,0,0,1,12692,6000,MIT,mdast utility to get the plain text content of a node
+@radix-ui/react-use-controllable-state,utility,259281212,364,229.18552,1.2.2,2021-03-03,2025-12-24,1891,109,4,2,2,0,4,38029,94,MIT,"This is an internal utility, not intended for public usage."
+@radix-ui/react-focus-guards,utility,230432796,41,228.92915,1.1.3,2020-12-15,2025-12-24,1969,111,4,0,2,0,2,11884,0,MIT,"This is an internal utility, not intended for public usage."
+hast-util-from-html,utility,30240146,176,228.70761,2.0.3,2022-05-29,2024-09-17,1439,7,2,6,0,0,6,60670,31636,MIT,hast utility to parse from HTML
+@radix-ui/react-focus-scope,utility,234895638,97,228.47057,1.1.8,2020-12-15,2025-12-24,1969,236,4,3,4,0,7,61635,83,MIT,"This is an internal utility, not intended for public usage."
+unist-util-remove-position,utility,45092499,135,228.33989,5.0.0,2016-02-07,2023-07-07,3742,13,2,2,0,0,2,11038,6135,MIT,unist utility to remove positions from a tree
+@radix-ui/react-popper,utility,215800649,57,227.5684,1.2.8,2020-12-15,2025-12-24,1969,263,4,10,4,0,14,77364,0,MIT,"This is an internal utility, not intended for public usage."
+glogg,utility,9698442,77,227.4685,2.2.0,2014-12-29,2024-04-04,4147,7,1,1,0,0,1,6846,3605,MIT,Global logging utility
+@radix-ui/react-roving-focus,utility,215279005,47,227.24603,1.1.11,2020-12-15,2025-12-24,1969,280,4,9,4,0,13,66828,0,MIT,"This is an internal utility, not intended for public usage."
+@wdio/config,utility,13671123,25,227.05444,9.27.1,2018-11-06,2026-04-30,2739,382,3,7,0,0,7,40461,118,MIT,A helper utility to parse and validate WebdriverIO options
+asynckit,utility,418488703,1097,227.0333,0.5.0,2016-05-18,2025-12-18,3640,5,1,0,0,0,0,26621,6875,MIT,"Minimal async jobs utility library, with streams support"
+@radix-ui/react-arrow,utility,210267254,17,226.77039,1.1.8,2020-12-15,2025-12-24,1969,222,4,1,4,0,5,10514,77,MIT,"This is an internal utility, not intended for public usage."
+@babel/types,utility,691244634,4540,226.74873,7.29.0,2017-10-30,2026-04-29,3111,203,4,2,0,0,2,2750097,0,MIT,Babel Types is a Lodash-esque utility library for AST nodes
+hast-util-whitespace,utility,117268083,57,226.57356,3.0.0,2016-04-15,2023-07-31,3674,8,2,1,0,0,1,11781,7097,MIT,hast utility to check if a node is inter-element whitespace
+@radix-ui/react-menu,utility,186851847,57,225.81438,2.1.16,2020-12-15,2025-12-24,1969,362,4,18,4,0,22,247134,0,MIT,"This is an internal utility, not intended for public usage."
+log,utility,4953406,352,225.35513,6.3.2,2011-05-23,2024-10-22,5463,18,1,7,0,0,7,37540,6523,ISC,Universal pluggable logging utility
+path-to-regexp,utility,677643211,7040,224.90822,8.4.2,2012-08-01,2026-04-01,5026,73,6,0,0,0,0,59680,7831,MIT,Express style path to RegExp utility
+micromark-util-normalize-identifier,utility,131011316,42,224.52124,2.0.1,2021-06-07,2024-11-12,1795,8,1,1,0,0,1,12256,5212,MIT,"micromark utility normalize identifiers (as found in references, definitions)"
+@stripe/stripe-js,utility,31834205,888,223.9661,9.4.0,2020-01-10,2026-04-30,2309,195,10,0,0,0,0,988553,6679,MIT,Stripe.js loading utility
+@wdio/logger,utility,17888084,153,223.90396,9.18.0,2018-11-06,2025-07-16,2739,132,3,5,0,0,5,29781,0,MIT,A helper utility for logging of WebdriverIO packages
+@zag-js/focus-trap,utility,3239015,21,223.85896,1.40.0,2024-09-12,2026-04-11,602,139,1,1,0,0,1,84822,392,MIT,Focus trap utility
+mdast-util-definitions,utility,31644930,101,223.05775,6.0.0,2015-07-17,2023-07-08,3947,20,2,3,0,0,3,10772,5521,MIT,mdast utility to find definition nodes in a tree
+lib0,utility,17633859,426,222.74536,0.2.117,2019-03-12,2026-04-14,2612,151,1,1,0,0,1,2405826,0,MIT,> Monorepo of isomorphic utility functions
+@grpc/proto-loader,utility,178181992,1740,222.35678,0.8.0,2018-04-30,2026-05-07,2928,61,3,4,0,0,4,122180,7298,Apache-2.0,gRPC utility library for loading .proto files
+micromark-util-chunked,utility,130034458,54,222.22086,2.0.1,2021-06-07,2024-11-12,1795,8,1,1,0,0,1,16255,5570,MIT,micromark utility to splice and push with giant arrays
+remeda,utility,23708124,739,221.9594,2.34.0,2018-05-07,2026-04-27,2922,262,3,0,0,0,0,2814167,3486,MIT,A utility library for JavaScript and Typescript.
+unist-util-inspect,utility,3162936,40,221.066,8.1.0,2015-07-31,2024-07-16,3933,19,2,1,0,0,1,21881,5510,MIT,unist utility to inspect nodes
+hast-util-parse-selector,utility,80443786,44,220.81932,4.0.0,2016-02-21,2023-08-01,3728,14,2,1,0,0,1,12652,5558,MIT,hast utility to create an element from a simple CSS selector
+@typescript-eslint/eslint-plugin,typescript,468311303,13097,328.81683,8.59.2,2019-01-19,2026-05-06,2665,4570,2,8,3,0,11,2082186,0,MIT,TypeScript plugin for ESLint
+@typescript-eslint/scope-manager,typescript,584939732,85,320.13556,8.59.2,2020-06-29,2026-05-06,2138,3896,2,2,0,0,2,413780,0,MIT,TypeScript scope analyser for ESLint
+@typescript-eslint/types,typescript,638617956,206,318.2267,8.59.2,2020-06-29,2026-05-06,2138,3929,2,0,0,0,0,111896,0,MIT,Types for the TypeScript-ESTree AST spec
+@babel/preset-typescript,typescript,142718175,4973,317.95712,7.28.5,2017-10-30,2026-04-29,3111,110,4,5,1,0,6,25861,0,MIT,Babel preset for TypeScript.
+@typescript-eslint/utils,typescript,540100834,1278,314.69666,8.59.2,2022-01-14,2026-05-06,1574,2948,2,4,2,0,6,197768,0,MIT,Utilities for working with TypeScript + ESLint together
+@typescript-eslint/typescript-estree,typescript,614864573,513,312.70163,8.59.2,2019-01-19,2026-05-06,2665,4657,2,9,1,0,10,372280,0,MIT,A parser that converts TypeScript source code into an ESTree compatible form
+@typescript-eslint/parser,typescript,492234240,13931,311.00388,8.59.2,2019-01-19,2026-05-06,2665,4653,2,5,2,0,7,13307,0,MIT,An ESLint custom parser which leverages TypeScript ESTree
+@babel/plugin-transform-typescript,typescript,148991592,872,309.93484,7.28.6,2017-10-30,2026-04-29,3111,157,4,5,1,0,6,143514,0,MIT,Transform TypeScript into ES.next
+typescript-eslint,typescript,288006754,3037,307.04468,8.59.2,2019-08-13,2026-05-06,2459,1357,2,4,2,0,6,31244,0,MIT,Tooling which enables you to use TypeScript with ESLint
+@babel/plugin-syntax-typescript,typescript,255652125,265,305.7216,7.28.6,2017-10-30,2026-04-29,3111,95,4,1,1,0,2,6945,0,MIT,Allow parsing of TypeScript syntax
+@typescript-eslint/project-service,typescript,391998537,7,297.65128,8.59.2,2025-05-27,2026-05-06,345,439,2,3,1,0,4,13868,0,MIT,Standalone TypeScript project service wrapper for linting.
+@typescript-eslint/type-utils,typescript,469028674,90,293.64127,8.59.2,2022-01-03,2026-05-06,1585,2964,2,5,2,0,7,90975,0,MIT,Type utilities for working with TypeScript + ESLint together
+cosmiconfig-typescript-loader,typescript,35335877,344,291.533,6.3.0,2021-11-30,2026-04-09,1619,37,1,1,3,0,4,13886,3242,MIT,TypeScript loader for cosmiconfig
+openapi-typescript-helpers,typescript,15082319,71,285.80508,0.1.0,2023-08-17,2026-02-11,994,17,2,0,0,0,0,28278,219,MIT,TypeScript helpers for consuming openapi-typescript types
+@typescript-eslint/visitor-keys,typescript,603040666,48,285.78647,8.59.2,2020-06-29,2026-05-06,2138,3928,2,2,0,0,2,13224,0,MIT,Visitor keys used to help traverse the TypeScript-ESTree AST
+detective-typescript,typescript,18442227,24,274.8269,14.1.2,2017-08-09,2026-04-24,3193,41,3,3,1,0,4,7920,1941,MIT,Get the dependencies of a TypeScript module
+guid-typescript,typescript,7139516,339,270.75638,1.0.9,2018-01-11,2022-05-04,3038,10,1,0,0,0,0,4549,1195,ISC,Guid generator to typescript
+eslint-import-resolver-typescript,typescript,142330245,3007,268.6354,4.4.4,2017-10-10,2025-06-25,3131,79,3,7,3,0,10,59971,14674,ISC,This plugin adds `TypeScript` support to `eslint-plugin-import`
+openapi-typescript,typescript,13918322,294,265.75687,7.13.0,2020-10-17,2026-02-11,2028,156,2,6,1,0,7,878193,3182,MIT,Convert OpenAPI 3.0 & 3.1 schemas to TypeScript
+typescript-json-schema,typescript,3756475,385,257.00198,0.67.2,2015-10-02,2026-05-05,3870,97,2,9,0,0,9,257618,11297,BSD-3-Clause,typescript-json-schema generates JSON Schema files from your Typescript sources
+@typescript-eslint/experimental-utils,typescript,37694313,187,256.54987,5.62.0,2019-05-10,2023-07-10,2554,2612,2,1,1,0,2,4902,0,MIT,(Experimental) Utilities for working with TypeScript + ESLint together
+@rollup/plugin-typescript,typescript,11624579,2058,256.50192,12.3.0,2019-12-03,2025-10-23,2347,52,4,2,3,0,5,160275,14833,MIT,Seamless integration between Rollup and TypeScript.
+typescript-memoize,typescript,1885358,163,252.7077,1.1.1,2016-12-09,2022-09-15,3436,12,1,0,0,0,0,29916,7602,MIT,Memoize decorator for Typescript
+@sveltejs/acorn-typescript,typescript,12243551,30,251.02536,1.0.9,2025-02-26,2026-02-17,435,9,3,0,1,0,1,198778,1954,MIT,Acorn plugin that parses TypeScript
+typescript-tuple,typescript,6008900,20,249.55196,5.0.1,2018-09-09,2022-05-22,2797,32,1,1,0,0,1,42547,5394,MIT,Generics to work with tuples in TypeScript
+react-docgen-typescript,typescript,50847493,328,249.27379,2.4.0,2016-05-08,2025-06-10,3651,81,1,0,1,0,1,263189,7721,MIT,[![Build Status](https://github.com/styleguidist/react-docgen-typescript/actions/workflows/nodejs.yml/badge.svg)](https://github.com/styleguidist/react-docgen-typescript/actions/workflows/nodejs.yml)
+@typescript/vfs,typescript,10223487,89,247.51698,1.6.4,2020-04-09,2026-02-18,2219,23,6,1,1,0,2,251779,12196,MIT,A Map based TypeScript Virtual File System.
+eslint-config-airbnb-typescript,typescript,8252864,1068,245.33629,18.0.0,2019-01-22,2024-03-02,2662,56,1,1,3,0,4,26208,6004,MIT,Airbnb's ESLint config with TypeScript support
+@typescript/native-preview,typescript,22818971,43,245.03163,7.0.0-dev.20260507.1,2025-05-22,2026-05-07,350,345,6,0,0,7,7,2162819,737,Apache-2.0,Preview CLI and JS API for the native TypeScript compiler port
+@cspell/dict-typescript,typescript,5421969,8,244.8386,3.2.3,2020-11-28,2025-07-09,1986,27,1,0,0,0,0,40321,0,MIT,TypeScript and JavaScript dictionary for cspell.
+json-schema-to-typescript,typescript,9218902,705,243.65175,15.0.4,2016-03-31,2025-01-14,3689,116,1,9,0,0,9,201144,11254,MIT,compile json schema to typescript typings
+@endemolshinegroup/cosmiconfig-typescript-loader,typescript,4721714,23,241.54407,3.0.2,2018-10-13,2024-04-04,2763,7,2,4,1,0,5,12678,3456,MIT,A TypeScript loader for Cosmiconfig
+acorn-typescript,typescript,1438847,49,241.17923,1.4.13,2023-01-11,2024-01-03,1212,50,1,0,1,0,1,531856,2034,MIT,"Alternative, TypeScript parser"
+volar-service-typescript,typescript,4425990,26,241.01738,0.0.70,2023-04-26,2026-02-26,1107,75,1,6,1,0,7,166107,362,MIT,Integrate TypeScript into Volar
+@vue/eslint-config-typescript,typescript,6395962,470,239.6031,14.7.0,2018-02-08,2026-02-17,3009,77,5,4,3,0,7,52433,7098,MIT,ESLint config for TypeScript + Vue.js projects
+@serverless/typescript,typescript,711243,20,239.42043,4.30.0,2020-11-18,2026-01-08,1996,91,2,0,0,0,0,55499,2392,ISC,Serverless typescript definitions
+typescript-compare,typescript,6117205,5,235.80801,0.0.2,2018-09-13,2022-05-22,2793,3,1,1,0,0,1,3432,28,MIT,TypeScript generics to compare types
+typescript-plugin-css-modules,typescript,3419043,119,234.92354,5.2.0,2018-11-16,2025-07-23,2729,49,1,16,1,1,18,75751,15469,MIT,CSS modules support for TypeScript
+sf-symbols-typescript,typescript,14462941,24,233.46143,2.2.0,2023-03-03,2025-12-02,1161,5,1,0,0,0,0,284616,4878,MIT,```ts import type { SFSymbol } from 'sf-symbols-typescript'
+ember-cli-typescript,typescript,2618661,250,230.0324,5.3.0,2015-07-12,2026-03-11,3952,73,7,10,0,0,10,304219,15856,MIT,Allow Ember apps to use TypeScript files.
+@storybook/react-docgen-typescript-plugin,typescript,20069470,21,229.96834,1.0.1,2021-05-20,2024-11-20,1813,21,12,7,2,0,9,67416,0,MIT,A webpack plugin to inject react typescript docgen information.
+gatsby-plugin-typescript,typescript,1247148,287,229.15517,5.16.0,2017-03-21,2026-01-26,3334,608,7,7,1,0,8,56126,3138,MIT,Adds TypeScript support to Gatsby
+@tsd/typescript,typescript,1420871,2,228.99352,6.0.3,2021-05-13,2026-04-17,1820,57,1,0,0,0,0,38825065,1846,MIT,TypeScript with some extras for type-checking.
+typescript-formatter,typescript,439885,117,226.92618,7.2.2,2014-02-15,2022-06-28,4464,54,1,2,1,0,3,138937,6739,MIT,Formatter of TypeScript code
+babel-plugin-transform-typescript-metadata,typescript,15078032,145,226.57777,0.4.0,2019-03-24,2025-10-29,2601,9,1,1,1,0,2,25176,4867,MIT,Babel plugin to emit decorator metadata like typescript compiler
+type-fest,typescript,1295927830,6039,226.22562,5.6.0,2019-03-13,2026-04-17,2612,190,1,1,0,0,1,550504,62242,(MIT OR CC0-1.0),A collection of essential TypeScript types
+md5-typescript,typescript,243867,60,225.54524,1.0.5,2017-09-02,2023-01-02,3169,6,1,0,0,0,0,96038,197,ISC,Md5 typescript
+@react-native/typescript-config,typescript,3479992,16,222.7633,0.85.3,2023-05-11,2026-05-07,1092,1029,2,0,0,0,0,2827,0,MIT,Default TypeScript configuration for React Native apps
+@typescript/native-preview-linux-x64,typescript,20853511,0,221.47427,7.0.0-dev.20260507.1,2025-05-22,2026-05-07,350,345,6,0,0,0,0,28798857,174,Apache-2.0,Preview CLI and JS API for the native TypeScript compiler port
+typescript-logic,typescript,5875683,4,221.2739,0.0.0,2018-09-13,2022-05-22,2793,1,1,0,0,0,0,2620,28,MIT,TypeScript generics to work with boolean types
+typescript-language-server,typescript,6186533,68,221.00304,5.1.3,2017-08-11,2025-11-19,3191,145,3,0,0,0,0,2341055,12009,Apache-2.0,Language Server Protocol (LSP) implementation for TypeScript using tsserver
+tslib,typescript,1544686193,138933,220.48271,2.8.1,2014-12-30,2025-10-28,4146,46,6,0,0,0,0,90359,4033,0BSD,Runtime library for TypeScript helper functions
+@istanbuljs/nyc-config-typescript,typescript,2308153,53,220.47153,1.0.2,2019-01-29,2022-04-05,2655,10,5,1,1,0,2,6094,1482,ISC,nyc configuration that works with typescript
+@mark.probst/typescript-json-schema,typescript,954540,20,219.4076,0.55.0,2018-12-02,2023-01-09,2713,3,1,8,0,0,8,235224,10754,BSD-3-Clause,typescript-json-schema generates JSON Schema files from your Typescript sources
+tree-sitter-typescript,typescript,1559375,477,219.39488,0.23.2,2017-08-02,2024-11-11,3199,37,11,3,1,0,4,38844097,1572,MIT,TypeScript and TSX grammars for tree-sitter
+volar-service-typescript-twoslash-queries,typescript,3927391,2,216.50488,0.0.70,2023-04-26,2026-02-26,1107,71,1,1,1,0,2,5092,443,MIT,Integrate TypeScript Twoslash into Volar
+tsx,typescript,186826538,3024,215.72398,4.21.0,2015-08-20,2025-11-30,3913,119,1,2,0,1,3,432652,1373,MIT,TypeScript Execute (tsx): Node.js enhanced with esbuild to run TypeScript & ESM files
+@types/node,typescript,1341021936,40227,215.64166,25.6.1,2016-05-17,2026-05-07,3642,2329,1,1,0,0,1,2350251,1497,MIT,TypeScript definitions for node
+@graphql-codegen/typescript,typescript,33341354,410,214.25616,6.0.1,2019-03-18,2026-05-06,2607,6504,5,5,1,0,6,79226,28,MIT,GraphQL Code Generator plugin for generating TypeScript types
+react-refresh-typescript,typescript,585102,43,212.73444,2.0.12,2020-10-14,2026-03-27,2031,20,1,0,2,0,2,88734,2812,MIT,React Refresh transformer for TypeScript
+@qdrant/openapi-typescript-fetch,typescript,1889367,2,212.59233,1.2.6,2023-05-11,2024-03-04,1092,7,2,0,0,0,0,40053,6265,MIT,A typed fetch client for openapi-typescript
+json-schema-to-typescript-lite,typescript,2477991,5,212.2763,15.0.0,2024-03-27,2025-07-24,770,5,1,2,0,0,2,392067,685,MIT,Lite version of json-schema-to-typescript
+@workflow/typescript-plugin,typescript,1121916,1,212.06798,4.0.2,2025-10-22,2026-04-30,196,12,20,0,1,0,1,127093,0,Apache-2.0,TypeScript Language Service Plugin for Workflow SDK
+gulp-typescript,typescript,858573,982,211.94456,6.0.0-alpha.1,2014-02-10,2024-11-06,4468,72,1,6,1,0,7,81411,14464,MIT,A typescript compiler for gulp with incremental compilation support.
+ts-loader,typescript,53715268,4846,211.0966,9.5.7,2015-01-21,2026-04-02,4124,168,4,5,2,0,7,263036,30613,MIT,TypeScript loader for webpack
+openapi-typescript-codegen,typescript,2005863,62,210.78185,0.30.0,2019-11-24,2025-12-22,2356,108,1,5,0,0,5,231195,4220,MIT,Library that generates Typescript clients based on the OpenAPI specification.
+@vue/cli-plugin-typescript,typescript,853883,75,210.59915,5.0.9,2018-01-25,2025-08-21,3024,159,3,9,5,0,14,21352,1629,MIT,typescript plugin for vue-cli
+@ava/typescript,typescript,161311,9,208.72661,7.0.0,2020-01-26,2026-04-16,2293,11,2,2,0,0,2,12279,2782,MIT,TypeScript provider for AVA
+fumadocs-typescript,typescript,214785,5,203.41621,5.2.6,2024-03-04,2026-04-15,794,42,1,9,8,0,17,26957,60,MIT,Typescript Integration for Fumadocs
+@nuxt/typescript-build,typescript,218523,23,201.58286,3.0.2,2019-07-05,2024-12-05,2498,68,6,4,2,0,6,8440,632,MIT,Nuxt.js TypeScript support
+karma-typescript,typescript,413624,28,199.65076,5.5.4,2016-08-22,2023-05-01,3545,66,2,43,2,0,45,358911,30780,MIT,Simplifying running unit tests with coverage for Typescript projects.
+@dprint/typescript,typescript,191653,15,199.42963,0.96.0,2021-06-19,2026-05-04,1783,139,1,0,0,0,0,4178086,651,MIT,Wasm module for dprint-plugin-typescript.
+@openapi-codegen/typescript,typescript,220388,4,199.12357,11.1.0,2022-01-17,2025-10-01,1571,41,1,7,0,0,7,246446,0,MIT,OpenAPI Codegen typescript generators
+typescript-strict-plugin,typescript,1059541,1,198.65486,2.4.4,2021-03-23,2024-06-07,1871,29,2,5,0,0,5,61409,5065,MIT,Typescript tools that help with migration to the strict mode
+@definitelytyped/typescript-versions,typescript,403105,6,198.44357,0.1.11,2020-04-14,2026-03-25,2213,208,7,0,0,0,0,11105,79,MIT,List of supported TypeScript versions
+typescript-transform-paths,typescript,1654197,133,198.37532,3.5.6,2019-02-02,2025-12-31,2650,69,1,1,1,0,2,182636,6199,MIT,Transforms module resolution paths using TypeScript path mapping and/or custom paths
+launchdarkly-api-typescript,typescript,342474,2,198.22491,22.0.0,2021-02-22,2026-03-05,1900,35,1,1,0,0,1,16117538,65536,Unlicense,OpenAPI client for launchdarkly-api-typescript
+react-docgen-typescript-plugin,typescript,1232540,23,197.50867,1.0.8,2020-06-09,2024-06-19,2158,57,1,6,2,0,8,67859,9453,MIT,A webpack plugin to inject react typescript docgen information.
+@spotify/eslint-config-typescript,typescript,594077,4,197.31012,15.0.0,2019-06-21,2025-08-08,2512,38,1,0,3,0,3,24891,508,Apache-2.0,Spotify's ESLint config for TypeScript
+typescript-auto-import-cache,typescript,4447270,6,197.09088,0.3.6,2023-03-05,2025-05-20,1159,10,1,1,0,0,1,112040,186,MIT,TypeScript Language Service Completion API is slow when calculate auto-import.
+babel-plugin-const-enum,typescript,14653099,37,196.17816,1.2.0,2019-07-07,2022-04-11,2495,10,1,3,1,0,4,15146,3546,MIT,Transform TypeScript `const` enums
+typescript-collections,typescript,412646,187,195.91072,1.3.3,2015-05-12,2023-07-15,4013,24,3,0,0,0,0,575378,6003,MIT,"A complete, fully tested data structure library written in TypeScript."
+@typescript/native-preview-linux-arm64,typescript,3041708,0,195.49374,7.0.0-dev.20260507.1,2025-05-22,2026-05-07,350,345,6,0,0,0,0,27651985,178,Apache-2.0,Preview CLI and JS API for the native TypeScript compiler port
+@tokenizer/token,typescript,78241589,12,194.75302,0.3.0,2019-12-25,2022-04-07,2325,4,1,0,0,0,0,3037,1451,MIT,TypeScript definition for strtok3 token
+joi-to-typescript,typescript,212583,14,194.26907,4.15.0,2020-09-06,2024-12-05,2069,64,1,0,1,0,1,208606,11584,MIT,Convert Joi Schemas to TypeScript interfaces
+@tapjs/typescript,typescript,721158,3,194.1002,3.5.8,2023-08-04,2026-05-01,1007,86,2,1,1,0,2,49031,1973,BlueOak-1.0.0,a built-in tap extension that adds typescript support
+@safe-global/safe-gateway-typescript-sdk,typescript,2318447,6,194.0582,3.23.1,2022-12-08,2026-03-13,1246,88,2,0,0,0,0,144604,2077,MIT,[![npm](https://img.shields.io/npm/v/@safe-global/safe-gateway-typescript-sdk?label=%40safe-global%2Fsafe-gateway-typescript-sdk)](https://www.npmjs.com/package/@safe-global/safe-gateway-typescript-sdk)
+typescript-parsec,typescript,119915,23,193.69415,0.3.4,2019-09-06,2023-03-24,2435,8,1,0,0,0,0,95620,2653,MIT,TypeScript Parser Combinator
+typescript-string-operations,typescript,650955,49,193.55547,1.6.1,2017-01-26,2025-06-28,3388,59,1,0,0,0,0,16495,5169,MIT,"Simple lightweight string operation library for Typescript, works with Angular"
+queue-typescript,typescript,180697,23,193.50153,1.0.1,2018-05-23,2022-05-13,2906,2,1,1,0,0,1,9614,5774,MIT,Simple Typescript Queue with generics type support
+stack-typescript,typescript,159924,9,192.8099,1.0.4,2018-05-23,2022-05-18,2906,2,1,1,0,0,1,9734,5775,MIT,Simple Typescript Stack with generics type support
+@typescript/native-preview-darwin-arm64,typescript,2331084,0,192.21071,7.0.0-dev.20260507.1,2025-05-22,2026-05-07,350,345,6,0,0,0,0,28337570,180,Apache-2.0,Preview CLI and JS API for the native TypeScript compiler port
+@modelcontextprotocol/sdk,typescript,144639048,47020,192.16364,1.29.0,2024-11-11,2026-03-30,542,78,6,17,2,0,19,4268166,14987,MIT,Model Context Protocol implementation for TypeScript
+@typescript/native-preview-win32-x64,typescript,2007345,0,192.05893,7.0.0-dev.20260507.1,2025-05-22,2026-05-07,350,346,6,0,0,0,0,29243966,174,Apache-2.0,Preview CLI and JS API for the native TypeScript compiler port
+@total-typescript/ts-reset,typescript,4209629,104,191.59044,0.6.1,2023-02-19,2024-09-02,1173,22,1,0,0,0,0,182913,674,MIT,"A CSS reset for TypeScript, improving types for common JavaScript API's"
+@rushstack/heft-typescript-plugin,typescript,272751,13,191.5136,1.3.12,2022-09-21,2026-04-20,1324,178,4,5,1,0,6,622304,530,MIT,Heft plugin for TypeScript
+fp-ts,typescript,20552707,2567,190.97867,2.16.11,2017-02-11,2025-08-18,3372,233,1,0,0,0,0,4737462,5015,MIT,Functional programming in TypeScript
+react,react,538518304,210399,2306.207,19.2.6,2011-10-26,2026-05-06,5307,2802,2,0,0,0,0,171604,0,MIT,React is a JavaScript library for building user interfaces.
+react-is,react,1193297417,4021,255.23927,19.2.6,2017-10-19,2026-05-06,3122,2660,2,0,0,0,0,13532,0,MIT,Brand checking of React Elements.
+react-smooth,react,140432930,65,244.59048,4.0.4,2016-01-28,2024-12-16,3752,56,4,3,2,0,5,308681,5088,MIT,react animation library
+react-router,react,225206053,8673,240.90575,7.15.0,2014-02-02,2026-05-05,4477,1151,2,2,2,0,4,4277233,114,MIT,Declarative routing for React
+react-dom,react,507775903,171907,230.99382,19.2.6,2014-05-06,2026-05-06,4384,2757,2,1,1,0,2,7319413,0,MIT,React package for working with the DOM.
+@types/react,react,473045314,19147,229.78267,19.2.14,2016-05-17,2026-04-01,3642,695,1,1,0,0,1,410399,0,MIT,TypeScript definitions for react
+react-redux,react,108324221,17600,227.25075,9.2.0,2015-07-11,2024-12-10,3953,141,5,2,3,0,5,822524,3254,MIT,Official React bindings for Redux
+react-freeze,react,17538450,48,225.06757,1.0.4,2021-10-27,2024-02-28,1653,5,2,0,1,0,1,17179,8960,MIT,React Freeze
+@react-navigation/native,react,18997735,1590,224.76797,7.2.3,2018-10-12,2026-05-07,2764,334,7,5,2,0,7,240748,221,MIT,React Native integration for React Navigation
+@floating-ui/react-dom,react,262866070,485,224.63686,2.1.8,2021-12-01,2026-03-03,1618,51,2,1,2,0,3,63701,81,MIT,Floating UI for React DOM
+eslint-plugin-react-hooks,react,332964092,10057,224.01627,7.1.1,2018-10-25,2026-05-06,2751,2646,1,5,1,0,6,4095735,0,MIT,ESLint rules for React Hooks
+react-markdown,react,85818506,5499,222.4812,10.1.0,2015-05-09,2025-03-07,4016,98,3,11,2,0,13,52637,26233,MIT,React component to render markdown
+react-draggable,react,22532214,2322,222.32445,4.5.0,2014-07-25,2025-06-25,4304,80,2,2,2,0,4,243471,13481,MIT,React draggable component
+lucide-react,react,323585335,12405,222.29504,1.14.0,2020-10-19,2026-04-29,2026,666,1,0,1,0,1,30003915,2722,ISC,A Lucide icon library package for React applications.
+eslint-plugin-react,react,182867908,16983,219.72426,7.37.5,2014-12-16,2025-04-03,4160,216,2,18,1,0,19,937569,39167,MIT,React specific linting rules for ESLint
+react-router-dom,react,200214545,24064,218.42482,7.15.0,2016-12-14,2026-05-05,3431,1047,2,1,2,0,3,5457,292,MIT,Declarative routing for React web applications
+@storybook/react,react,59060672,1376,217.94557,10.3.6,2017-05-17,2026-05-07,3277,3213,12,4,4,0,8,1189875,0,MIT,Storybook React renderer
+@floating-ui/react,react,64981886,1666,217.83286,0.27.19,2022-12-10,2026-03-03,1243,83,2,3,2,0,5,928632,73,MIT,Floating UI for React
+@types/react-dom,react,382339190,13009,215.79524,19.2.3,2016-05-17,2025-11-12,3642,182,1,0,1,0,1,30063,15,MIT,TypeScript definitions for react-dom
+@mdx-js/react,react,61639806,1631,215.71356,3.1.1,2019-03-28,2025-08-29,2597,119,4,1,2,0,3,14393,7099,MIT,React context for MDX
+react-transition-group,react,214186548,8481,215.71083,4.4.5,2016-12-09,2023-06-09,3436,44,3,4,2,0,6,244028,1568,BSD-3-Clause,A react component toolset for managing animations
+@tiptap/react,react,33089920,1509,214.10442,3.22.5,2021-02-26,2026-04-28,1896,389,6,3,6,2,11,470774,982,MIT,React components for tiptap
+react-refresh,react,225017445,2682,213.64001,0.18.0,2019-06-14,2026-05-06,2519,2589,1,0,0,0,0,58408,0,MIT,React is a JavaScript library for building user interfaces.
+@vitejs/plugin-react,react,181738660,2035,212.82872,6.0.1,2021-09-20,2026-05-07,1690,82,2,1,3,0,4,39392,5915,MIT,The default Vite plugin for React projects
+@react-spring/web,react,20808898,1003,212.34505,10.0.3,2019-06-03,2025-09-18,2530,137,1,4,2,0,6,55919,41,MIT,`react-dom` support

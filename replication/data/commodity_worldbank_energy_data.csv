@@ -1,0 +1,19 @@
+item,worldbank_series,worldbank_unit,worldbank_2024_value,price_usd_kg,energy_mj_kg,energy_source
+Aluminum,Aluminum,($/mt),2419.01666666667,2.41901666666667,220.0,ICE/lifecycle literature
+Copper,Copper,($/mt),9142.14,9.14214,70.0,lifecycle literature
+Lead,Lead,($/mt),2069.44666666667,2.06944666666667,30.0,lifecycle literature
+Tin,Tin,($/mt),30066.2691666667,30.0662691666667,250.0,lifecycle literature
+Nickel,Nickel,($/mt),16813.9625,16.813962500000002,160.0,lifecycle literature
+Zinc,Zinc,($/mt),2775.8425,2.7758425,55.0,lifecycle literature
+Gold,Gold,($/troy oz),2387.7025,76766.41795871264,200000.0,mining lifecycle literature
+Platinum,Platinum,($/troy oz),955.16833333333,30709.37501535194,190000.0,mining lifecycle literature
+Silver,Silver,($/troy oz),28.26916666667,908.874813205622,2900.0,mining lifecycle literature
+Steel proxy: iron ore,"Iron ore, cfr spot",($/dmtu),109.3975,6.782645,25.0,ICE steel value; price proxy is iron ore
+Crude oil,"Crude oil, average",($/bbl),78.73372222222,0.5789244281045588,6.1,extraction/processing energy estimate
+Coal,"Coal, Australian",($/mt),136.14666666667,0.13614666666667,2.0,extraction/processing energy estimate
+Wheat,"Wheat, US SRW",($/mt),230.878850445,0.230878850445,4.5,agricultural lifecycle literature
+Rice,"Rice, Thai 5%",($/mt),588.41666666667,0.58841666666667,6.0,agricultural lifecycle literature
+Sugar,"Sugar, world",($/kg),0.44860342633,0.44860342633,8.0,agricultural lifecycle literature
+Coffee,"Coffee, Arabica",($/kg),5.62214843667,5.62214843667,50.0,agricultural lifecycle literature
+Beef,Beef,($/kg),5.9312988625,5.9312988625,70.0,agricultural lifecycle literature
+Rubber,"Rubber, TSR20 **",($/kg),1.75368333333,1.75368333333,100.0,polymer/lifecycle literature
